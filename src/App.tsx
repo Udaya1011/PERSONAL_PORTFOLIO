@@ -134,7 +134,7 @@ const Hero = () => {
             <div className="absolute inset-0 bg-white/5 rounded-full blur-2xl animate-pulse"></div>
             <div className="relative w-full h-full rounded-full border-2 border-white/10 overflow-hidden bg-dark-800 shadow-2xl group">
               <SafeImage
-                src="/images/home-profile.png"
+                src="/images/home-profile.webp"
                 alt="Udayakumar D - Full Stack MERN Developer Profile"
                 loading="eager"
                 decoding="async"
@@ -678,139 +678,139 @@ const IdentityReveal = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => v
             onClick={(e) => e.stopPropagation()}
             className="reveal-glass w-full max-w-4xl rounded-[2rem] border border-white/15 bg-gradient-to-br from-neutral-950 via-black to-neutral-900 overflow-hidden relative shadow-[0_0_80px_rgba(255,255,255,0.06)] cursor-default"
           >
-                        {/* Subtle Monochrome Ambient Glows */}
+            {/* Subtle Monochrome Ambient Glows */}
             <div className="absolute -top-24 -right-24 w-72 h-72 bg-white/10 blur-[100px] rounded-full pointer-events-none"></div>
-                      <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-white/5 blur-[100px] rounded-full pointer-events-none"></div>
+            <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-white/5 blur-[100px] rounded-full pointer-events-none"></div>
 
-                      {/* Close Button */}
-                      <button
-                        onClick={onClose}
-                        aria-label="Close identity card"
-                        className="absolute top-5 right-5 z-20 w-9 h-9 rounded-full border border-white/15 bg-white/5 hover:bg-white hover:text-black text-gray-300 flex items-center justify-center transition-all"
-                      >
-                        <FiX size={16} />
-                      </button>
+            {/* Close Button */}
+            <button
+              onClick={onClose}
+              aria-label="Close identity card"
+              className="absolute top-5 right-5 z-20 w-9 h-9 rounded-full border border-white/15 bg-white/5 hover:bg-white hover:text-black text-gray-300 flex items-center justify-center transition-all"
+            >
+              <FiX size={16} />
+            </button>
 
-                      <div className="relative z-10 flex flex-col md:flex-row">
-                        {/* Left Panel - Portrait & Identity */}
-                        <div className="w-full md:w-[38%] p-8 md:p-10 flex flex-col items-center justify-center border-b md:border-b-0 md:border-r border-white/10 bg-white/[0.02]">
-                          <div className="relative mb-7">
-                            <div className="absolute -inset-2 rounded-full border border-dashed border-white/15 animate-[spin_25s_linear_infinite]"></div>
-                            <div className="w-36 h-36 md:w-48 md:h-48 rounded-full border-2 border-white/20 p-1.5 relative bg-dark-900">
-                              <div className="w-full h-full rounded-full overflow-hidden bg-dark-800 group">
-                                <SafeImage
-                                  src="/images/home-profile.png"
-                                  alt="Udayakumar D"
-                                  className="w-full h-full object-contain object-top origin-top filter grayscale hover:grayscale-0 transition-all duration-700 scale-[1.15] group-hover:scale-[1.20]"
-                                  onError={(e: any) => { e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" }}
-                                />
-                              </div>
-                            </div>
-                          </div>
+            <div className="relative z-10 flex flex-col md:flex-row">
+              {/* Left Panel - Portrait & Identity */}
+              <div className="w-full md:w-[38%] p-8 md:p-10 flex flex-col items-center justify-center border-b md:border-b-0 md:border-r border-white/10 bg-white/[0.02]">
+                <div className="relative mb-7">
+                  <div className="absolute -inset-2 rounded-full border border-dashed border-white/15 animate-[spin_25s_linear_infinite]"></div>
+                  <div className="w-36 h-36 md:w-48 md:h-48 rounded-full border-2 border-white/20 p-1.5 relative bg-dark-900">
+                    <div className="w-full h-full rounded-full overflow-hidden bg-dark-800 group">
+                      <SafeImage
+                        src="/images/home-profile.webp"
+                        alt="Udayakumar D"
+                        className="w-full h-full object-contain object-top origin-top filter grayscale hover:grayscale-0 transition-all duration-700 scale-[1.15] group-hover:scale-[1.20]"
+                        onError={(e: any) => { e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" }}
+                      />
+                    </div>
+                  </div>
+                </div>
 
-                            <div className="text-center space-y-2">
-                              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-semibold tracking-[0.2em] text-gray-300 uppercase">
-                                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                                Launch Web Dreams
-                              </div>
-                              <h2 className="text-2xl font-black tracking-tight text-white">UDAYAKUMAR D</h2>
-                              <p className="text-[10px] font-medium tracking-[0.25em] text-gray-400 uppercase">Full Stack & Zoho CRM Dev</p>
-                              <p className="text-[10px] tracking-widest text-gray-500 uppercase pt-1 flex items-center justify-center gap-1.5">
-                                <FiMapPin size={10} /> Tiruppur, Tamil Nadu
-                              </p>
-                            </div>
-                          </div>
+                <div className="text-center space-y-2">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-semibold tracking-[0.2em] text-gray-300 uppercase">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Launch Web Dreams
+                  </div>
+                  <h2 className="text-2xl font-black tracking-tight text-white">UDAYAKUMAR D</h2>
+                  <p className="text-[10px] font-medium tracking-[0.25em] text-gray-400 uppercase">Full Stack & Zoho CRM Dev</p>
+                  <p className="text-[10px] tracking-widest text-gray-500 uppercase pt-1 flex items-center justify-center gap-1.5">
+                    <FiMapPin size={10} /> Tiruppur, Tamil Nadu
+                  </p>
+                </div>
+              </div>
 
-                          {/* Right Panel - Details */}
-                              <div className="flex-1 p-8 md:p-10 flex flex-col">
-                                <div className="flex items-center justify-between mb-6 pr-8">
-                                  <p className="text-[10px] font-bold tracking-[0.3em] text-white/60 uppercase">Digital ID · Identity Verified</p>
-                                  <span className="text-[9px] font-bold tracking-[0.2em] text-gray-500 uppercase border border-white/10 px-2.5 py-1 rounded-md">v4.0</span>
-                                </div>
+              {/* Right Panel - Details */}
+              <div className="flex-1 p-8 md:p-10 flex flex-col">
+                <div className="flex items-center justify-between mb-6 pr-8">
+                  <p className="text-[10px] font-bold tracking-[0.3em] text-white/60 uppercase">Digital ID · Identity Verified</p>
+                  <span className="text-[9px] font-bold tracking-[0.2em] text-gray-500 uppercase border border-white/10 px-2.5 py-1 rounded-md">v4.0</span>
+                </div>
 
-                                    <div className="mb-7">
-                                      <h1 className="text-4xl md:text-6xl font-black text-white tracking-tighter leading-none mb-3">UDAYA</h1>
-                                      <p className="text-xs text-gray-400 leading-relaxed border-l-2 border-white/25 pl-4">
-                                        Full Stack MERN & Zoho CRM Developer currently working at <span className="text-white font-semibold">Launch Web Dreams</span>.
-                                        Focused on scalable web apps, Zoho automation, WordPress, Shopify, and SEO optimization.
-                                      </p>
-                                    </div>
+                <div className="mb-7">
+                  <h1 className="text-4xl md:text-6xl font-black text-white tracking-tighter leading-none mb-3">UDAYA</h1>
+                  <p className="text-xs text-gray-400 leading-relaxed border-l-2 border-white/25 pl-4">
+                    Full Stack MERN & Zoho CRM Developer currently working at <span className="text-white font-semibold">Launch Web Dreams</span>.
+                    Focused on scalable web apps, Zoho automation, WordPress, Shopify, and SEO optimization.
+                  </p>
+                </div>
 
-                                          {/* Stats Row */}
-                                          <div className="grid grid-cols-3 gap-3 mb-7">
-                                            {[
-                                              { label: 'Projects', value: '09+' },
-                                              { label: 'Internships', value: '02' },
-                                              { label: 'Current', value: 'LWD' },
-                                            ].map((stat, idx) => (
-                                              <div key={idx} className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 text-center">
-                                                <p className="text-lg font-black text-white leading-none">{stat.value}</p>
-                                                <p className="text-[9px] text-gray-500 uppercase tracking-widest mt-1.5">{stat.label}</p>
-                                              </div>
+                {/* Stats Row */}
+                <div className="grid grid-cols-3 gap-3 mb-7">
+                  {[
+                    { label: 'Projects', value: '09+' },
+                    { label: 'Internships', value: '02' },
+                    { label: 'Current', value: 'LWD' },
+                  ].map((stat, idx) => (
+                    <div key={idx} className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 text-center">
+                      <p className="text-lg font-black text-white leading-none">{stat.value}</p>
+                      <p className="text-[9px] text-gray-500 uppercase tracking-widest mt-1.5">{stat.label}</p>
+                    </div>
                   ))}
-                                        </div>
+                </div>
 
-                                          {/* Stack Tags */}
-                                          <div className="mb-7">
-                                            <p className="text-[10px] font-bold text-white/80 uppercase tracking-[0.25em] mb-3">Core Stack & Tools</p>
-                                            <div className="flex flex-wrap gap-1.5">
-                                              {[
-                                                'Zoho CRM', 'Zoho Flow', 'Zoho Forms', 'SalesIQ',
-                                                'Salestrail', 'WordPress', 'Shopify', 'SEO',
-                                                'MongoDB Atlas', 'Firebase', 'Cloudinary', 'Postman'
-                                              ].map((tag, idx) => (
-                                                <span
-                                                  key={idx}
-                                                  className="text-[10px] font-medium px-2.5 py-1 rounded-md border border-white/10 bg-white/[0.04] text-gray-300"
-                                                >
-                                                  {tag}
-                                                </span>
-                                              ))}
-                                            </div>
-                                          </div>
+                {/* Stack Tags */}
+                <div className="mb-7">
+                  <p className="text-[10px] font-bold text-white/80 uppercase tracking-[0.25em] mb-3">Core Stack & Tools</p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {[
+                      'Zoho CRM', 'Zoho Flow', 'Zoho Forms', 'SalesIQ',
+                      'Salestrail', 'WordPress', 'Shopify', 'SEO',
+                      'MongoDB Atlas', 'Firebase', 'Cloudinary', 'Postman'
+                    ].map((tag, idx) => (
+                      <span
+                        key={idx}
+                        className="text-[10px] font-medium px-2.5 py-1 rounded-md border border-white/10 bg-white/[0.04] text-gray-300"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
 
-                                              {/* Footer Bar */}
-                                              <div className="mt-auto pt-5 border-t border-white/10 flex flex-wrap gap-4 justify-between items-center">
-                                                <div className="flex items-center gap-4 text-gray-400">
-                                                  <a href="https://github.com/Udaya1011" target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-white transition-colors"><FiGithub size={16} /></a>
-                                                  <a href="https://www.linkedin.com/in/udayakumar-d-8471b430b" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-white transition-colors"><FiLinkedin size={16} /></a>
-                                                  <a href="https://www.instagram.com/k_i_n_g__m_a_k_er/?igsh=cHFnYW5pMG5wdGNy" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-white transition-colors"><FiInstagram size={16} /></a>
-                                                </div>
-                                                <p className="text-[10px] font-bold tracking-widest text-gray-500 uppercase">
-                                                  Built by <span className="text-white font-black">UDAYAKUMAR D</span>
-                                                </p>
-                                              </div>
-                                            </div>
-                                          </div>
-                                        </motion.div>
+                {/* Footer Bar */}
+                <div className="mt-auto pt-5 border-t border-white/10 flex flex-wrap gap-4 justify-between items-center">
+                  <div className="flex items-center gap-4 text-gray-400">
+                    <a href="https://github.com/Udaya1011" target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-white transition-colors"><FiGithub size={16} /></a>
+                    <a href="https://www.linkedin.com/in/udayakumar-d-8471b430b" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-white transition-colors"><FiLinkedin size={16} /></a>
+                    <a href="https://www.instagram.com/k_i_n_g__m_a_k_er/?igsh=cHFnYW5pMG5wdGNy" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-white transition-colors"><FiInstagram size={16} /></a>
+                  </div>
+                  <p className="text-[10px] font-bold tracking-widest text-gray-500 uppercase">
+                    Built by <span className="text-white font-black">UDAYAKUMAR D</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </motion.div>
 
-                                      <motion.p
-                                        initial={{ opacity: 0 }}
-                                        animate={{ opacity: 0.45 }}
-                                        className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold tracking-[0.4em] text-white uppercase pointer-events-none whitespace-nowrap"
-                                      >
-                                        Click anywhere to close
-                                      </motion.p>
-                                    </motion.div>
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 0.45 }}
+            className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold tracking-[0.4em] text-white uppercase pointer-events-none whitespace-nowrap"
+          >
+            Click anywhere to close
+          </motion.p>
+        </motion.div>
       )}
-                                  </AnimatePresence>
-                                  );
+    </AnimatePresence>
+  );
 };
 
-                                  // --- Safe Image Component ---
-                                  const SafeImage = ({src, alt, className, onError, ...props }: any) => {
+// --- Safe Image Component ---
+const SafeImage = ({ src, alt, className, onError, ...props }: any) => {
   const [blobUrl, setBlobUrl] = useState<string | null>(null);
 
   useEffect(() => {
-                                    let isMounted = true;
+    let isMounted = true;
 
-                                  // Fetch image as blob to hide actual URL in Sources
-                                  fetch(src)
+    // Fetch image as blob to hide actual URL in Sources
+    fetch(src)
       .then(response => response.blob())
       .then(blob => {
         if (isMounted) {
           const url = URL.createObjectURL(blob);
-                                  setBlobUrl(url);
+          setBlobUrl(url);
         }
       })
       .catch(() => {
@@ -818,37 +818,37 @@ const IdentityReveal = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => v
       });
 
     return () => {
-                                    isMounted = false;
-                                  if (blobUrl && blobUrl.startsWith('blob:')) {
-                                    URL.revokeObjectURL(blobUrl);
+      isMounted = false;
+      if (blobUrl && blobUrl.startsWith('blob:')) {
+        URL.revokeObjectURL(blobUrl);
       }
     };
   }, [src]);
 
-                                  return (
-                                  <img
-                                    src={blobUrl || ''}
-                                    alt={alt}
-                                    className={`${className} ${!blobUrl ? 'opacity-0' : 'opacity-100 transition-opacity duration-500'}`}
-                                    onError={onError}
-                                    {...props}
-                                  />
-                                  );
+  return (
+    <img
+      src={blobUrl || ''}
+      alt={alt}
+      className={`${className} ${!blobUrl ? 'opacity-0' : 'opacity-100 transition-opacity duration-500'}`}
+      onError={onError}
+      {...props}
+    />
+  );
 };
 
 // --- Loading Screen Component ---
 const LoadingScreen = () => (
-                                  <div className="fixed inset-0 z-[100] flex items-center justify-center bg-dark-900">
-                                    <div className="w-16 h-16 border-4 border-dark-700 border-t-white rounded-full animate-spin"></div>
-                                  </div>
-                                  );
+  <div className="fixed inset-0 z-[100] flex items-center justify-center bg-dark-900">
+    <div className="w-16 h-16 border-4 border-dark-700 border-t-white rounded-full animate-spin"></div>
+  </div>
+);
 
 
-                                  // --- Main App Component ---
-                                  function App() {
+// --- Main App Component ---
+function App() {
   const [loading, setLoading] = useState(true);
-                                  const [showTopBtn, setShowTopBtn] = useState(false);
-                                  const [showIdentity, setShowIdentity] = useState(false);
+  const [showTopBtn, setShowTopBtn] = useState(false);
+  const [showIdentity, setShowIdentity] = useState(false);
 
   useEffect(() => {
     // Simulate Loading
@@ -857,82 +857,82 @@ const LoadingScreen = () => (
     // Global Listeners
     const handleScroll = () => {
       if (window.scrollY > 400) setShowTopBtn(true);
-                                  else setShowTopBtn(false);
+      else setShowTopBtn(false);
     };
 
     const handleDragStart = (e: DragEvent) => {
       if ((e.target as HTMLElement).tagName === 'IMG') {
-                                    e.preventDefault();
-                                  return false;
+        e.preventDefault();
+        return false;
       }
     };
 
-                                  window.addEventListener('scroll', handleScroll);
-                                  window.addEventListener('dragstart', handleDragStart);
+    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('dragstart', handleDragStart);
 
     return () => {
-                                    clearTimeout(timer);
-                                  window.removeEventListener('scroll', handleScroll);
-                                  window.removeEventListener('dragstart', handleDragStart);
+      clearTimeout(timer);
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('dragstart', handleDragStart);
     };
   }, []);
 
-  const scrollToTop = () => window.scrollTo({top: 0, behavior: 'smooth' });
+  const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 
-                                  if (loading) return <LoadingScreen />;
+  if (loading) return <LoadingScreen />;
 
-                                  return (
-                                  <div
-                                    onContextMenu={(e) => {
-                                      e.preventDefault();
-                                      setShowIdentity(true);
-                                    }}
-                                    className="min-h-screen bg-dark-900 text-white selection:bg-white selection:text-black"
-                                  >
-                                    <Helmet>
-                                      <title>Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio</title>
-                                      <meta name="title" content="Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio" />
-                                      <meta name="description" content="Official Developer Portfolio of Udayakumar D (Udaya Kumar) - Full Stack MERN Developer & UI/UX Engineer based in Tirupur, India. Explore Udaya's web applications, lyrics studio, Yolo Messenger, React.js projects, and resume." />
-                                      <link rel="canonical" href="https://udaya-portfolio.onrender.com/" />
-                                      <meta property="og:title" content="Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio" />
-                                      <meta property="og:description" content="Official Developer Portfolio of Udayakumar D (Udaya Kumar) - Full Stack MERN Developer & UI/UX Engineer based in Tirupur, India. Explore Udaya's web applications, lyrics studio, Yolo Messenger, React.js projects, and resume." />
-                                      <meta property="og:url" content="https://udaya-portfolio.onrender.com/" />
-                                      <meta property="og:image" content="https://udaya-portfolio.onrender.com/og-image.png" />
-                                      <meta name="twitter:card" content="summary_large_image" />
-                                      <meta name="twitter:title" content="Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio" />
-                                      <meta name="twitter:description" content="Official Developer Portfolio of Udayakumar D (Udaya Kumar) - Full Stack MERN Developer & UI/UX Engineer based in Tirupur, India." />
-                                      <meta name="twitter:image" content="https://udaya-portfolio.onrender.com/og-image.png" />
-                                    </Helmet>
+  return (
+    <div
+      onContextMenu={(e) => {
+        e.preventDefault();
+        setShowIdentity(true);
+      }}
+      className="min-h-screen bg-dark-900 text-white selection:bg-white selection:text-black"
+    >
+      <Helmet>
+        <title>Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio</title>
+        <meta name="title" content="Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio" />
+        <meta name="description" content="Official Developer Portfolio of Udayakumar D (Udaya Kumar) - Full Stack MERN Developer & UI/UX Engineer based in Tirupur, India. Explore Udaya's web applications, lyrics studio, Yolo Messenger, React.js projects, and resume." />
+        <link rel="canonical" href="https://udaya-portfolio.onrender.com/" />
+        <meta property="og:title" content="Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio" />
+        <meta property="og:description" content="Official Developer Portfolio of Udayakumar D (Udaya Kumar) - Full Stack MERN Developer & UI/UX Engineer based in Tirupur, India. Explore Udaya's web applications, lyrics studio, Yolo Messenger, React.js projects, and resume." />
+        <meta property="og:url" content="https://udaya-portfolio.onrender.com/" />
+        <meta property="og:image" content="https://udaya-portfolio.onrender.com/og-image.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Udayakumar D (Udaya) | Full Stack MERN Developer Portfolio" />
+        <meta name="twitter:description" content="Official Developer Portfolio of Udayakumar D (Udaya Kumar) - Full Stack MERN Developer & UI/UX Engineer based in Tirupur, India." />
+        <meta name="twitter:image" content="https://udaya-portfolio.onrender.com/og-image.png" />
+      </Helmet>
 
-                                    <Navbar />
-                                    <main id="main-content">
-                                      <Hero />
-                                      <About />
-                                      <Skills />
-                                      <Projects />
-                                      <Contact />
-                                    </main>
-                                    <Footer />
+      <Navbar />
+      <main id="main-content">
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Contact />
+      </main>
+      <Footer />
 
-                                    <IdentityReveal isOpen={showIdentity} onClose={() => setShowIdentity(false)} />
+      <IdentityReveal isOpen={showIdentity} onClose={() => setShowIdentity(false)} />
 
-                                    {/* Back to Top Button */}
-                                    <AnimatePresence>
-                                      {showTopBtn && (
-                                        <motion.button
-                                          initial={{ opacity: 0, y: 20 }}
-                                          animate={{ opacity: 1, y: 0 }}
-                                          exit={{ opacity: 0, y: 20 }}
-                                          onClick={scrollToTop}
-                                          aria-label="Scroll to top of page"
-                                          className="fixed bottom-8 right-8 w-12 h-12 bg-white text-black rounded-full flex items-center justify-center shadow-lg hover:bg-gray-300 border border-white transition-colors z-50"
-                                        >
-                                          <FiArrowUp size={24} />
-                                        </motion.button>
-                                      )}
-                                    </AnimatePresence>
-                                  </div>
-                                  );
+      {/* Back to Top Button */}
+      <AnimatePresence>
+        {showTopBtn && (
+          <motion.button
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 20 }}
+            onClick={scrollToTop}
+            aria-label="Scroll to top of page"
+            className="fixed bottom-8 right-8 w-12 h-12 bg-white text-black rounded-full flex items-center justify-center shadow-lg hover:bg-gray-300 border border-white transition-colors z-50"
+          >
+            <FiArrowUp size={24} />
+          </motion.button>
+        )}
+      </AnimatePresence>
+    </div>
+  );
 }
 
-                                  export default App;
+export default App;
